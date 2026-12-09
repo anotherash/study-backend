@@ -5,3 +5,7 @@ node_modules/
 *~
 *.bak
 .env
+
+# Локальные данные PostgreSQL первого семестра
+/БР1.1/Lab1/dbs/
+/БР1.1/Lab1/.env
